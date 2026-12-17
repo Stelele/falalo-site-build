@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Wt as e,Yt as t,fn as n,ln as r,qt as i,t as a}from"#entry";import{l as o,o as s,t as c}from"./gPMl8VRG.js";var l={};function u(a,l){return r(),i(`div`,null,[t(o),e(`main`,null,[n(a.$slots,`default`)]),t(s),t(c)])}var d=a(l,[[`render`,u]]);export{d as default};
