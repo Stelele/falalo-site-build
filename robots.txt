@@ -1,0 +1,6 @@
+# START nuxt-robots (indexable)
+User-agent: *
+Disallow: 
+
+Sitemap: https://falalo-site-5ta95.ondigitalocean.app/sitemap.xml
+# END nuxt-robots
