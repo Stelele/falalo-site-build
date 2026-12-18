@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$t as e,At as t,Bt as n,It as r,Lt as i,Nt as a,Tn as o,Zt as s}from"#entry";var c={class:`grid grid-cols-2 gap-y-2 gap-x-4 max-w-md`},l=Object.assign(n({__name:`RoomFeatureList`,props:{features:{}},setup(n){return(l,u)=>(s(),r(`ul`,c,[(s(!0),r(t,null,e(n.features,e=>(s(),r(`li`,{key:e,class:`text-sm flex items-center gap-2`},[u[0]||=a(`span`,{class:`text-brass`,"aria-hidden":`true`},`✓`,-1),i(` `+o(e),1)]))),128))]))}}),{__name:`RoomFeatureList`});export{l as t};

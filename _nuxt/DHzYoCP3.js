@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{It as e,Nt as t,Rt as n,Zt as r,en as i,t as a}from"#entry";import{l as o,o as s,t as c}from"./BJ2askum.js";var l={};function u(a,l){return r(),e(`div`,null,[n(o),t(`main`,null,[i(a.$slots,`default`)]),n(s),n(c)])}var d=a(l,[[`render`,u]]);export{d as default};
